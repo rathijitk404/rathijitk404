@@ -4,7 +4,7 @@ usage: python views.py <outdir> <github_user>"""
 import base64, io, math, os, re, subprocess, sys
 from PIL import Image
 
-START = 1347  # starting number; real visits are added on top (set 0 for the true count)
+START = 0     # real count only; set a number here to start higher
 N = 24        # frames per loop (90 ms each)
 # per digit sprite: (which pixels are "eye", [eye boxes x0,y0,x1,y1]) and the row under which the head ends (sway)
 EYES = {0: ("blue", [(15, 19, 22, 23), (25, 19, 32, 23)]), 1: ("red", [(18, 16, 25, 24), (26, 16, 32, 24)]),
